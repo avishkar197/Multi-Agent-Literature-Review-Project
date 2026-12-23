@@ -5,7 +5,6 @@ A **Multi-Agent System** for automatically generating comprehensive literature r
 ![Python](https://img.shields.io/badge/Python-3.9+-blue?logo=python)
 ![AutoGen](https://img.shields.io/badge/AutoGen-0.10-green)
 ![Groq](https://img.shields.io/badge/Groq-LLaMA--4-purple)
-![License](https://img.shields.io/badge/License-MIT-yellow)
 
 ## 🎯 Overview
 
@@ -135,7 +134,7 @@ This project leverages a **multi-agent architecture** powered by Microsoft's Aut
 ## 📂 Project Structure
 
 ```
-Literature-review-agent/
+Multi-Agent-Literature-Review-Project/
 ├── multi_agent_system_for_creating_literature_reviews.ipynb   # Main notebook
 ├── Research Paper for Multi-agent System.pdf                  # Reference paper
 └── README.md                                                    # Documentation
@@ -153,8 +152,8 @@ Literature-review-agent/
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com/aditya153/Literature-review-agent.git
-   cd Literature-review-agent
+   git clone https://github.com/avishkar197/Multi-Agent-Literature-Review-Project.git
+   cd Multi-Agent-Literature-Review-Project
    ```
 
 2. **Install dependencies:**
@@ -165,7 +164,7 @@ Literature-review-agent/
 3. **Configure API key:**
    ```python
    import os
-   os.environ["OPENAI_API_KEY"] = "your-groq-api-key"
+   os.environ["OPENAI_API_KEY"] = os.getenv("GROQ_API_KEY")  # set GROQ_API_KEY in your environment; never commit keys
    os.environ["OPENAI_BASE_URL"] = "https://api.groq.com/openai/v1"
    ```
 
@@ -239,19 +238,13 @@ llm_config = {
 }
 ```
 
-## 🤝 Contributing
+## 👥 Team
 
-Contributions are welcome! Please feel free to submit a Pull Request.
+Developed as a team project by **Avishkar Jadhav** ([@avishkar197](https://github.com/avishkar197)) and **Aditya** ([@aditya153](https://github.com/aditya153)).
+Original repository: [aditya153/Literature-review-agent](https://github.com/aditya153/Literature-review-agent)
 
-1. Fork the repository
-2. Create your feature branch (`git checkout -b feature/AmazingFeature`)
-3. Commit your changes (`git commit -m 'Add some AmazingFeature'`)
-4. Push to the branch (`git push origin feature/AmazingFeature`)
-5. Open a Pull Request
-
-## 📄 License
-
-This project is licensed under ME.
+<!-- Add your own contributions here, e.g.:
+**My contributions:** designed the agent workflow, implemented the evaluation loop, ... -->
 
 ## 🙏 Acknowledgements
 
